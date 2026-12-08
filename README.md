@@ -59,4 +59,4 @@ Python, Pandas, NumPy, Scikit-learn, LightGBM, XGBoost, Optuna, SHAP, SciPy/Stat
 
 ## 자세한 분석 서사
 
-Day 01~09 전체 분석 과정과 의사결정 근거는 [`프로젝트_전체_서사_정리.md`](./프로젝트_전체_서사_정리.md)에 정리되어 있습니다.
+Day 01~09 전체 분석 과정과 의사결정 근거는 [`프로젝트_전체_서사_정리.md`](./reports/프로젝트_전체_서사_정리.md)에 정리되어 있습니다.
